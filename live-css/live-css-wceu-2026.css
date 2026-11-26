@@ -81,6 +81,12 @@
 	outline-color: white;
 }
 
+
+:root {
+    --svg-test: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2240%22%2F%3E%3C%2Fsvg%3E");
+}
+
+
 .wp-block-button .wp-block-button__link {
 	letter-spacing: .05em;
 	font-family: var(--wp--preset--font-family--lato);
@@ -1427,11 +1433,6 @@ div:has(>.wp-block-heading):has(> .wp-block-wordcamp-speaker-sessions) {
   width: 340px !important;
   height: auto !important;
   max-width: 100%;
-}
-
-
-:root {
-    --svg-test: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2240%22%2F%3E%3C%2Fsvg%3E");
 }
 
 .svg-test {
