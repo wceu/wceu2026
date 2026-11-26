@@ -1428,3 +1428,13 @@ div:has(>.wp-block-heading):has(> .wp-block-wordcamp-speaker-sessions) {
   height: auto !important;
   max-width: 100%;
 }
+
+
+.svg-test {
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 78.939087 / 42.044762;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2078.939087%2042.044762%22%3E%3Cg%20transform%3D%22translate%28-65.530447%2C-50.52912%29%22%20font-family%3D%22Times%20New%20Roman%22%3E%3Ctext%20x%3D%2262.965935%22%20y%3D%2278.318085%22%20font-size%3D%2241.0323%22%3ESVG%3C%2Ftext%3E%3Ctext%20x%3D%22100.55531%22%20y%3D%2292.487061%22%20font-size%3D%226.35%22%3Etest%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
